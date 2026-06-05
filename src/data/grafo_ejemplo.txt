@@ -1,0 +1,5 @@
+EstacionCentral EstacionNorte 5
+EstacionCentral EstacionSur 7
+EstacionNorte EstacionEste 3
+EstacionNorte EstacionOeste 4
+EstacionSur EstacionOeste 6
